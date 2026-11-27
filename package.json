@@ -1,0 +1,18 @@
+{
+  "name": "duniverse-colors-redesign",
+  "version": "2.0.0",
+  "description": "Rediseño conceptual y prototipo interactivo de alta fidelidad para Duniverse Colors",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "ux-ui",
+    "redesign",
+    "duniverse-colors",
+    "nail-art",
+    "ecommerce"
+  ],
+  "author": "Lead UX/UI Designer & Senior Brand Strategist",
+  "license": "MIT"
+}
